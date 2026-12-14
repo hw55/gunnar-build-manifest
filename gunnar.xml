@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device & Common Trees (LineageOS 24.0 / Android 17 base) -->
+  <project name="LineageOS/android_device_oneplus_gunnar" path="device/oneplus/gunnar" remote="github" revision="lineage-24.0" />
+  <project name="LineageOS/android_device_oneplus_sm6375-common" path="device/oneplus/sm6375-common" remote="github" revision="lineage-24.0" />
+
+  <!-- Kernel -->
+  <project name="LineageOS/android_kernel_oneplus_sm6375" path="kernel/oneplus/sm6375" remote="github" revision="lineage-24.0" />
+
+  <!-- Hardware Extras -->
+  <project name="LineageOS/android_hardware_oplus" path="hardware/oplus" remote="github" revision="lineage-24.0" />
+
+  <!-- Vendor Blobs -->
+  <project name="TheMuppets/proprietary_vendor_oneplus_gunnar" path="vendor/oneplus/gunnar" remote="github" revision="lineage-24.0" />
+  <project name="TheMuppets/proprietary_vendor_oneplus_sm6375-common" path="vendor/oneplus/sm6375-common" remote="github" revision="lineage-24.0" />
+</manifest>
